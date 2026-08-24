@@ -1,0 +1,19 @@
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Packaged extension builds
+*.zip
+*.crx
+dist/
+
+# Logs / temp
+*.log
+tmp/
